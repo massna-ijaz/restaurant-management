@@ -1,0 +1,1 @@
+"""SmartDine backend application package."""
