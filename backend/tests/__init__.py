@@ -1,0 +1,1 @@
+"""SmartDine automated tests."""
