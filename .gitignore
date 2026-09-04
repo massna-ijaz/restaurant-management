@@ -1,0 +1,50 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+backend/.venv/
+
+# Node and frontend builds
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+dist/
+frontend/dist/
+frontend/.vinext/
+frontend/.wrangler/
+*.tsbuildinfo
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+data/imports/
+data/exports/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and test output
+*.log
+coverage/
+playwright-report/
+test-results/
+
