@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'SmartDine AI | Restaurant operations',
+  title: 'SmartDine | Restaurant Management System',
   description:
-    'A single-branch restaurant operations and manager decision-support workspace.',
+    'Orders, menu, recipes, stock, expenses and profit for one restaurant, with separate screens for managers and staff.',
 };
 
 export default function RootLayout({
